@@ -1,8 +1,8 @@
 "use client";
-import { faBook } from "@fortawesome/free-solid-svg-icons/faBook";
-import { faBuildingColumns } from "@fortawesome/free-solid-svg-icons/faBuildingColumns";
-import { faEarthEurope } from "@fortawesome/free-solid-svg-icons/faEarthEurope";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faBook } from "@fontawesome/free-solid-svg-icons/faBook";
+import { faBuildingColumns } from "@fontawesome/free-solid-svg-icons/faBuildingColumns";
+import { faEarthEurope } from "@fontawesome/free-solid-svg-icons/faEarthEurope";
+import { FontAwesomeIcon } from "@fontawesome/react-fontawesome";
 import React from "react";
 
 export default function Cards() {
